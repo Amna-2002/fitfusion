@@ -1,0 +1,62 @@
+{
+  "project_info": {
+    "project_number": "759226049232",
+    "project_id": "fit-fusion-8d552",
+    "storage_bucket": "fit-fusion-8d552.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:759226049232:android:b282679b12d5eb67deb4d5",
+        "android_client_info": {
+          "package_name": "com.example.fitfusion"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "759226049232-alb6evoo04h5m16qbjpc2ihibs26bedg.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.fitfusion",
+            "certificate_hash": "4fcfe7ade823856c342b6348ae44ace81f3ef84b"
+          }
+        },
+        {
+          "client_id": "759226049232-r8vhiqehv1jjnsssp27b7q153lco6aq8.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.fitfusion",
+            "certificate_hash": "3b1cef3d0fb037212c613091693f4f43871c3c0d"
+          }
+        },
+        {
+          "client_id": "759226049232-ggkd31qiqj8lf7qn3vngvb2aqks0hvvo.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBzug-GaZZmmYioAJMUckh1l_bJP57H73U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "759226049232-ggkd31qiqj8lf7qn3vngvb2aqks0hvvo.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "759226049232-frm2ek6nfvm5r4ot2puh9sb5ljsls3uf.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.fitfusion"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
